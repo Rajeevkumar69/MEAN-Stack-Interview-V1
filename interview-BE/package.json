@@ -1,0 +1,32 @@
+{
+     "name": "interview-be",
+     "version": "1.0.0",
+     "description": "Backend project for Interview preparation to manage CRUD operations",
+     "main": "index.js",
+     "keywords": [
+          "MongoDB",
+          "Express",
+          "NodeJs"
+     ],
+     "author": "rajeev",
+     "license": "ISC",
+     "type": "module",
+     "scripts": {
+          "dev": "nodemon index.js",
+          "start": "node index.js"
+     },
+     "dependencies": {
+          "cors": "^2.8.5",
+          "dotenv": "^16.4.0",
+          "express": "^5.1.0",
+          "helmet": "^8.1.0",
+          "http-status-codes": "^2.3.0",
+          "mongodb": "^7.0.0",
+          "mongoose": "^9.0.0",
+          "swagger-jsdoc": "^6.2.8",
+          "swagger-ui-express": "^5.0.1"
+     },
+     "devDependencies": {
+          "nodemon": "^3.1.11"
+     }
+}
